@@ -1,0 +1,240 @@
+.projects-hero {
+  padding-top: 2rem;
+}
+
+.projects-hero__copy {
+  max-width: 42rem;
+  margin-top: 1.4rem;
+}
+
+.projects-controls {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.projects-controls__filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.8rem;
+}
+
+.projects-filter {
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  padding: 0.75rem 1rem;
+  background: rgba(255, 255, 255, 0.56);
+  color: var(--muted);
+  font-weight: 700;
+  cursor: pointer;
+  transition:
+    background-color 0.2s ease,
+    color 0.2s ease,
+    transform 0.2s ease;
+}
+
+.projects-filter.is-active {
+  background: var(--accent);
+  border-color: transparent;
+  color: #ffffff;
+}
+
+.projects-filter:hover {
+  transform: translateY(-1px);
+}
+
+.projects-controls__count {
+  margin: 0;
+  color: var(--muted);
+  font-weight: 700;
+}
+
+.projects-showcase__top {
+  display: grid;
+  grid-template-columns: minmax(0, 1.75fr) minmax(280px, 0.85fr);
+  gap: 1.25rem;
+}
+
+.projects-feature,
+.projects-spotlight,
+.project-card {
+  padding: 1.2rem;
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease,
+    border-color 0.25s ease;
+  border: 1px solid transparent;
+}
+
+.projects-feature__image,
+.projects-spotlight__image,
+.project-card__image {
+  overflow: hidden;
+  border-radius: calc(var(--radius-md) - 4px);
+  background: #111111;
+}
+
+.projects-feature__image img {
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+}
+
+.projects-spotlight__image img,
+.project-card__image img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  transition: transform 0.35s ease;
+}
+
+.projects-feature__body,
+.projects-spotlight__body {
+  padding-top: 1rem;
+}
+
+.projects-feature__tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.projects-feature__tags .pill {
+  background: rgba(223, 42, 30, 0.1);
+  color: var(--accent);
+  font-weight: 700;
+}
+
+.projects-feature__body h2,
+.projects-spotlight__body h3,
+.project-card h3,
+.projects-cta__card h2 {
+  margin: 0;
+  letter-spacing: -0.05em;
+}
+
+.projects-feature__body h2 {
+  margin-top: 0.8rem;
+  font-size: clamp(1.8rem, 3vw, 2.7rem);
+}
+
+.projects-spotlight__body h3,
+.project-card h3 {
+  margin-top: 0.8rem;
+  font-size: 1.35rem;
+}
+
+.projects-feature__body p,
+.projects-spotlight__body p,
+.project-card p,
+.projects-cta__card p {
+  color: var(--muted);
+  line-height: 1.7;
+}
+
+.projects-feature__actions,
+.project-card__links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.projects-gallery {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.25rem;
+  margin-top: 1.25rem;
+}
+
+.project-card {
+  display: flex;
+  flex-direction: column;
+  min-height: 100%;
+}
+
+.project-card h3 {
+  margin-bottom: 0.6rem;
+}
+
+.project-card p {
+  margin: 0;
+}
+
+.project-card__links {
+  margin-top: auto;
+}
+
+.project-card__links a {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.5rem 0.9rem;
+  border-radius: 999px;
+  border: 1px solid var(--line);
+  background: rgba(255, 255, 255, 0.6);
+  transition:
+    transform 0.2s ease,
+    background-color 0.2s ease,
+    border-color 0.2s ease;
+}
+
+.project-card__links a:hover {
+  transform: translateY(-2px);
+  border-color: rgba(223, 42, 30, 0.2);
+  background: rgba(223, 42, 30, 0.08);
+}
+
+.projects-feature:hover,
+.projects-spotlight:hover,
+.project-card:hover {
+  transform: translateY(-6px);
+  border-color: rgba(223, 42, 30, 0.16);
+  box-shadow: 0 22px 50px rgba(17, 17, 17, 0.12);
+}
+
+.projects-feature:hover img,
+.projects-spotlight:hover img,
+.project-card:hover img {
+  transform: scale(1.03);
+}
+
+.project-card__links a {
+  color: var(--accent);
+  font-weight: 700;
+}
+
+.projects-cta__card {
+  padding: 2.35rem;
+  border-radius: var(--radius-lg);
+  background: linear-gradient(135deg, #f92d2d, #cf1515);
+  color: #ffffff;
+}
+
+.projects-cta__card h2 {
+  font-size: clamp(2rem, 4vw, 3.2rem);
+}
+
+.projects-cta__card p {
+  max-width: 42rem;
+}
+
+.projects-cta__card .secondary-button {
+  margin-top: 0.6rem;
+  background: #ffffff;
+}
+
+@media (max-width: 1100px) {
+  .projects-showcase__top,
+  .projects-gallery {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  .projects-controls {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
